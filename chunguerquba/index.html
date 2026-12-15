@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春姑二区_春姑二区社区生活服务_春姑二区本地资讯</title>
+<meta name="description" content="春姑二区社区生活服务平台，提供春姑二区本地资讯、邻里互助、生活服务与社区活动信息，服务春姑二区居民日常生活。">
+<meta name="keywords" content="春姑二区,春姑二区社区,春姑二区生活服务,春姑二区本地资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="春姑二区_春姑二区社区生活服务_春姑二区本地资讯">
+<meta property="og:description" content="春姑二区社区生活服务平台，提供本地资讯、邻里互助与生活服务信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4f43;
+  --brand-light:#e6f2ee;
+  --accent:#d9822b;
+  --accent-light:#fbeede;
+  --ink:#1c2523;
+  --ink-soft:#4a5a56;
+  --line:#d8e2de;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,58,49,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),#4c9a83);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.site-nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.site-nav a{
+  padding:.4rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(31,79,67,.92),rgba(47,111,94,.72)),
+    url("https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.02em}
+.hero p{font-size:1.02rem;color:#e7f2ee;max-width:44rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c1741f;text-decoration:none;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.26);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;color:#eaf4f1;border-bottom:1px dashed rgba(255,255,255,.28);padding-bottom:.45rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#fff}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt-bg{background:linear-gradient(180deg,#eef6f3,#f7faf9)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 28px rgba(24,58,49,.15);border-color:#bdd3cb}
+.card-media{aspect-ratio:16/10;background:#dfeae6;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:600;margin-right:.3rem;
+}
+.tag-accent{background:var(--accent-light);color:#a45f14}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;min-width:12rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,94,.15)}
+.search-box button{
+  padding:.45rem 1rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;
+  font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.empty-result{
+  padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);display:none;
+}
+.empty-result.show{display:block}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.step h3{margin:.7rem 0 .45rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* Timeline */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 1.5rem}
+.tl-item::before{content:"";position:absolute;left:-1.42rem;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-light)}
+.tl-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:600}
+.tl-item p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:600;
+  color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{transition:transform .22s ease;color:var(--accent);flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Interaction row */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.86rem;padding:.35rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.action-btn.liked{background:#fdecec;border-color:#e2a1a1;color:#b04141}
+.action-btn.saved{background:var(--accent-light);border-color:#e9c191;color:#a45f14}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:0 16px 40px rgba(24,58,49,.2);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.9rem)}
+.cta p{margin:0 auto 1.5rem;max-width:40rem;color:#dff0ea}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:var(--accent-light);color:#8a4d0d}
+
+/* Footer */
+.site-footer{background:#173029;color:#c7d8d2;padding:2.8rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c7d8d2;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9c1b9;margin:.3rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8ea8a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,32,27,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{font-size:.94rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:8px;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(24,58,49,.3);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;box-shadow:0 12px 24px rgba(24,58,49,.12);
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.6rem 0}
+  .hero h1{font-size:1.65rem}
+}
+@media (max-width:480px){
+  .grid-4,.steps,.stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春姑二区",
+  "url":"https://www.chungu2qu.example/",
+  "description":"春姑二区社区生活服务平台，提供春姑二区本地资讯、邻里互助、生活服务与社区活动信息。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"春姑二区社区服务中心",
+    "areaServed":"春姑二区"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#hero" aria-label="春姑二区 首页">
+      <span class="logo-mark" aria-hidden="true">春</span>春姑二区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about" class="active">社区概况</a>
+      <a href="#services">生活服务</a>
+      <a href="#news">本地资讯</a>
+      <a href="#guide">办事指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">社区生活服务平台</span>
+        <h1>春姑二区：把社区生活服务做得更近、更细、更踏实</h1>
+        <p>春姑二区是一个以居民日常需求为出发点的社区服务与资讯平台。我们整理春姑二区的生活服务信息、邻里互助动态、社区活动安排与办事指引，让居民少跑一趟路、少打一个电话，就能把生活里的小事办妥。信息每日更新，内容聚焦实用，服务围绕真实场景展开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看生活服务</a>
+          <a class="btn btn-ghost" href="#news">浏览本地资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="春姑二区服务速览">
+        <h2>春姑二区服务速览</h2>
+        <ul>
+          <li><span>日常便民窗口</span><b>9:00–18:00</b></li>
+          <li><span>邻里互助登记</span><b>当日响应</b></li>
+          <li><span>社区活动排期</span><b>每周更新</b></li>
+          <li><span>服务反馈通道</span><b>48 小时内回复</b></li>
+          <li><span>紧急维修联络</span><b>24 小时值班</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>春姑二区社区概况：一个有烟火气的日常空间</h2>
+        <p>春姑二区覆盖多个住宅组团、沿街商铺与公共活动空间，常住居民以家庭住户和上班族为主。我们把这些分散的资源整合成一张清晰的服务地图，让春姑二区的居民在需要时能迅速找到对应的人与窗口。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:center">
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516900557549-41557d405adf?auto=format&fit=crop&w=900&q=60" alt="春姑二区社区内的住宅楼栋与绿化步道实景" loading="lazy" width="900" height="560">
+          </div>
+        </div>
+        <div>
+          <p>春姑二区的社区形态介于老城区与新社区之间，既有熟悉的街坊关系，也有新建楼栋带来的新面孔。正因如此，春姑二区的服务不能只停留在通知栏，而要落到具体的生活场景里：快递代收、门禁报修、老人助餐、儿童活动、垃圾分类、宠物登记、邻里调解，每一件事都需要有人接得住、办得完。</p>
+          <p>平台将春姑二区的服务信息按“急事、日常事、长期事”三类整理。急事走值班通道，日常事走便民窗口，长期事走登记与回访。这样的分层让居民不再为一件小事反复询问，也让社区的人力用在更需要的地方。</p>
+          <div class="stats">
+            <div class="stat"><b>12</b><span>常设便民服务点</span></div>
+            <div class="stat"><b>36</b><span>月度社区活动场次</span></div>
+            <div class="stat"><b>24h</b><span>紧急维修值班</span></div>
+            <div class="stat"><b>1.8万</b><span>覆盖常住居民</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>春姑二区生活服务：按需求筛选，找到对口的窗口</h2>
+        <p>点击下方标签筛选春姑二区的服务项目，也可以直接输入关键词搜索。列表会即时给出结果，找不到时会有明确提示。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="服务分类筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="filter-btn" data-filter="便民" aria-pressed="false" type="button">便民办理</button>
+        <button class="filter-btn" data-filter="维修" aria-pressed="false" type="button">维修上门</button>
+        <button class="filter-btn" data-filter="互助" aria-pressed="false" type="button">邻里互助</button>
+        <button class="filter-btn" data-filter="生活" aria-pressed="false" type="button">生活配套</button>
+        <div class="search-box">
+          <input type="search" id="serviceSearch" placeholder="搜索服务，如 快递、报修" aria-label="搜索春姑二区服务">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="便民" data-keywords="快递 代收 寄存">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=60" alt="春姑二区便民快递代收点的货架与包裹" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">便民办理</span><span class="tag tag-accent">高频</span></div>
+            <h3>快递代收与寄存</h3>
+            <p>春姑二区设有多处快递代收点，支持工作时段寄存与周末延时领取。大件包裹可申请预约上门，登记后由值班人员统一安排。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">216</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="维修" data-keywords="水电 报修 门禁 维修">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581091877018-dac6a371d50f?auto=format&fit=crop&w=800&q=60" alt="春姑二区维修人员正在检修楼道照明与线路" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">维修上门</span><span class="tag tag-accent">24小时值班</span></div>
+            <h3>水电与门禁报修</h3>
+            <p>楼道照明、单元门禁、公共管道与常用家电问题，均可通过春姑二区值班通道登记。工作日两小时内响应，夜间急修单独记录。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">184</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="互助" data-keywords="邻里 互助 老人 志愿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=60" alt="春姑二区邻里互助活动中居民围坐交流的场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">邻里互助</span></div>
+            <h3>邻里互助登记</h3>
+            <p>面向春姑二区独居老人、行动不便居民与临时需要帮助的家庭，提供代购、陪同、助行等互助对接，志愿者与服务对象双向登记。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">301</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="助餐 食堂 老人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" alt="春姑二区社区助餐点的取餐窗口与餐食" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">生活配套</span></div>
+            <h3>社区助餐与配送</h3>
+            <p>春姑二区助餐点提供工作日午餐与晚餐，荤素搭配、少油少盐。行动不便居民可提前一天登记配送，配送时间集中在两个固定时段。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">147</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="便民" data-keywords="垃圾 分类 投放 环保">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=60" alt="春姑二区垃圾分类投放点的四色分类桶" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">便民办理</span></div>
+            <h3>垃圾分类投放指引</h3>
+            <p>春姑二区各楼组设固定投放点，明确投放时段与分类标准。大件垃圾与装修垃圾需提前预约清运，避免占用通道影响通行。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">122</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="停车 车位 充电 自行车">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=800&q=60" alt="春姑二区地面停车位与电动车充电棚" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">生活配套</span></div>
+            <h3>停车与充电登记</h3>
+            <p>春姑二区地面车位按登记先后分配，电动车集中充电棚配备定时断电装置。新增车辆与临时访客车辆均需完成登记后进入。</p>
+            <div class="actions">
+              <button class="action-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="likes">96</span></button>
+              <button class="action-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-result" id="emptyResult">没有找到匹配的春姑二区服务项目，请尝试更换关键词，或直接联系社区服务窗口获取帮助。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2>春姑二区本地资讯与社区动态</h2>
+        <p>汇集春姑二区近期的服务调整、活动安排与居民关心的实用信息，内容按时间倒序整理，便于快速浏览。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="color:var(--brand-dark);margin:.2rem 0 1rem">近期社区动态</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <time datetime="2026-12-02">2026年12月2日</time>
+              <h3>春姑二区冬季助餐配送时段调整</h3>
+              <p>因气温下降、路面湿滑，春姑二区助餐配送提前至 10:50 与 16:50 两个时段发车，居民可在前一天 18:00 前完成次日登记，避免临时加单造成配送延迟。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-11-28">2026年11月28日</time>
+              <h3>单元门禁系统升级完成</h3>
+              <p>春姑二区东侧三个单元的刷卡门禁已完成升级，新增访客临时密码功能。夜间 22:00 后恢复常规通行规则，请居民留意随身携带门禁卡。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-11-20">2026年11月20日</time>
+              <h3>邻里互助志愿者招募启动</h3>
+              <p>面向春姑二区招募邻里互助志愿者，重点覆盖陪同就医、代取药品与日常问候。报名后可参与统一培训，服务记录纳入社区互助档案。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-11-12">2026年11月12日</time>
+              <h3>公共区域照明集中检修</h3>
+              <p>春姑二区对楼道、地下车库与非机动车棚照明进行集中检修，共更换灯具与感应开关若干。居民如发现遗漏点位，可通过值班通道补充报修。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-11-05">2026年11月5日</time>
+              <h3>周末亲子活动场地开放预约</h3>
+              <p>春姑二区公共活动空间每周六上午开放预约，单次使用不超过三小时，需提前两个工作日登记。活动期间请注意音量，避免影响相邻住户休息。</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="color:var(--brand-dark);margin:.2rem 0 1rem">生活贴士与实用信息</h3>
+          <div class="grid" style="gap:1rem">
+            <article class="card">
+              <div class="card-body">
+                <div><span class="tag">冬季提醒</span></div>
+                <h3>冬季用水用水管防冻提示</h3>
+                <p>气温低于零度时，请为春姑二区朝北阳台的水管做好保温处理；长期外出可关闭总阀并排空余水。发现冻管不要强行敲击，应先缓慢复温后再检查渗漏。</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div><span class="tag">日常服务</span><span class="tag tag-accent">实用</span></div>
+                <h3>快递大件预约上门</h3>
+                <p>单件重量较大的包裹可申请春姑二区预约上门服务，上门时段为 14:00–17:00。预约时请说明楼栋、单元与是否需要搬运协助，便于安排人手。</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div><span class="tag">邻里关系</span></div>
+                <h3>噪声与装修时段约定</h3>
+                <p>春姑二区装修施工集中在工作日 8:30–12:00、14:00–18:00，节假日不安排敲击类作业。确有特殊情况的，需提前向楼组登记并告知相邻住户。</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div><span class="tag">安全提示</span></div>
+                <h3>电动车充电规范</h3>
+                <p>电动车请在春姑二区集中充电棚内充电，不要从楼道或家中引出线路。充电器出现发热、异味时应立即停止使用，并联系维修点检查。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>春姑二区办事指南：四步完成一次服务登记</h2>
+        <p>为了让居民少跑空趟，春姑二区把常见服务流程压缩为四个清晰步骤。按步骤操作，绝大多数事项可以在一次登记内闭环处理。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认事项类型</h3>
+          <p>先判断属于急事、日常事还是长期事。急事走 24 小时值班通道，日常事走便民窗口，长期事项先登记再安排回访。</p>
+        </div>
+        <div class="step">
+          <h3>准备基础信息</h3>
+          <p>常见需要的是楼栋单元门牌号、联系人电话与问题简述。涉及报修的，提前拍好现场照片，能显著缩短判断时间。</p>
+        </div>
+        <div class="step">
+          <h3>选择登记渠道</h3>
+          <p>可选择窗口登记、电话登记或平台在线登记。春姑二区推荐在线登记并留存编号，便于后续查询处理进度。</p>
+        </div>
+        <div class="step">
+          <h3>回访与确认</h3>
+          <p>处理完成后工作人员会进行回访。对结果不满意可在 48 小时内提交反馈，社区会安排二次核实与补充处理。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft)">春姑二区的办事指南根据居民反馈持续修订。若流程与现场执行不一致，请以窗口告知为准，并欢迎向我们反馈，以便及时更正。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>春姑二区常见问题解答</h2>
+        <p>以下问题来自春姑二区居民的高频咨询，点击标题可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">春姑二区的服务窗口具体几点开放？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规便民窗口开放时间为每天 9:00–18:00，中午不休。紧急维修值班通道 24 小时有人接听。节假日窗口安排会提前在春姑二区资讯栏目公布，建议出行前查看最新通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在春姑二区申请邻里互助？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>居民可通过社区服务窗口或本平台登记，说明需要的是代购、陪同就医还是日常问候。登记后由工作人员对接合适的志愿者，双方确认时间与方式后开展服务。服务过程由社区跟踪，遇到问题可随时反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">快递代收点可以选择周末领取吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。春姑二区快递代收点周末实行延时领取，具体时段以各点位公告为准。包裹寄存超过约定天数会统一提醒，长时间未领取的将集中退回，请留意短信通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">报修多久能上门处理？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>工作日内的常规报修一般在两小时内响应，涉及公共照明、门禁等影响通行安全的项目会优先安排。夜间与节假日的急修由值班人员处理，非紧急项目顺延至下一工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区活动的场地如何预约？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>春姑二区公共活动空间需提前两个工作日预约，单次使用时间不超过三小时，并遵守音量与结束时间约定。涉及人数较多的活动，请一并说明预计人数与设备需求，便于提前准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对服务结果不满意怎么办？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可在处理完成后的 48 小时内提交反馈，说明具体问题与期望处理方式。春姑二区会安排二次核实，必要时组织现场回访，并在三个工作日内给出处理意见。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>需要帮助？春姑二区服务窗口随时在</h2>
+        <p>无论是报修、互助登记还是活动预约，都可以通过在线登记提交。留下楼栋与联系方式，工作人员会在处理时段内主动联系。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="openForm">立即在线登记</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>春姑二区</h3>
+        <p>春姑二区社区生活服务平台，聚焦本地资讯、生活服务与邻里互助，为春姑二区居民提供实用、可信的日常信息。</p>
+      </div>
+      <div>
+        <h3>服务栏目</h3>
+        <ul>
+          <li><a href="#services">便民办理</a></li>
+          <li><a href="#services">维修上门</a></li>
+          <li><a href="#services">邻里互助</a></li>
+          <li><a href="#services">生活配套</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区信息</h3>
+        <ul>
+          <li><a href="#about">社区概况</a></li>
+          <li><a href="#news">本地资讯</a></li>
+          <li><a href="#guide">办事指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务窗口：春姑二区综合服务中心</li>
+          <li>值班电话：400-000-0000</li>
+          <li>窗口时段：9:00–18:00</li>
+          <li>反馈邮箱：service@chungu2qu.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春姑二区社区服务中心 · 春姑二区本地资讯与生活服务</span>
+      <span>信息持续更新 · 内容仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="formModal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="closeForm" aria-label="关闭登记窗口">✕</button>
+    <h3 id="formTitle">春姑二区在线登记</h3>
+    <p>请填写基础信息，提交后春姑二区工作人员将在处理时段内与您联系。</p>
+    <form id="regForm">
+      <p><label for="fName">联系人</label><br><input id="fName" type="text" required placeholder="请输入称呼" style="width:100%;padding:.5rem;border:1px solid var(--line);border-radius:8px"></p>
+      <p><label for="fAddr">楼栋单元</label><br><input id="fAddr" type="text" required placeholder="例如：3号楼2单元" style="width:100%;padding:.5rem;border:1px solid var(--line);border-radius:8px"></p>
+      <p><label for="fType">事项类型</label><br>
+        <select id="fType" style="width:100%;padding:.5rem;border:1px solid var(--line);border-radius:8px">
+          <option>便民办理</option><option>维修上门</option><option>邻里互助</option><option>生活配套</option><option>其他咨询</option>
+        </select>
+      </p>
+      <p><label for="fDesc">情况说明</label><br><textarea id="fDesc" rows="3" placeholder="简要描述需要处理的事情" style="width:100%;padding:.5rem;border:1px solid var(--line);border-radius:8px"></textarea></p>
+      <button class="btn btn-primary" type="submit" style="background:var(--brand);color:#fff">提交登记</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(siteNav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 服务筛选与搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  var searchInput = document.getElementById('serviceSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyResult = document.getElementById('emptyResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var catOk = (currentFilter === 'all' || cat === currentFilter);
+      var kwOk = (!kw || keys.toLowerCase().indexOf(kw) !== -1);
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyResult.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.likes');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入春姑二区收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 在线登记弹窗 */
+  var modal = document.getElementById('formModal');
+  var closeForm = document.getElementById('closeForm');
+  document.getElementById('openForm').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('fName').focus();
+  });
+  closeForm.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+  document.getElementById('regForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    this.reset();
+    showToast('登记已提交，春姑二区工作人员将在处理时段内联系您');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('春姑二区页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('春姑二区页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
